@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <body>
+    <canvas id="myCanvas" width="400" height="400"></canvas>
+
+    <script>
+      const canvas = document.getElementById("myCanvas");
+      const ctx = canvas.getContext("2d");
+
+      // Rectangle
+      ctx.fillStyle = "red";
+      ctx.fillRect(50, 50, 150, 100);
+
+      // Circle
+      ctx.beginPath();
+      ctx.arc(250, 200, 50, 0, Math.PI * 2);
+      ctx.fillStyle = "blue";
+      ctx.fill();
+
+      // Text
+      ctx.font = "20px Arial";
+      ctx.fillStyle = "black";
+      ctx.fillText("Hello Canvas", 50, 300);
+    </script>
+  </body>
+</html>
